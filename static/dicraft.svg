@@ -1,0 +1,17 @@
+<svg viewBox="0 0 61 13" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <path id="type" fill-rule="evenodd" d="
+      M0 0h8v1h1v1h1v8H9v1H8v1H0z M3 2.5v7h3v-1h1v-5H6v-1z
+      M11.25 4h3v8h-3z
+      M17.5 0h7v1h1v3h-3V2.5h-3v1h-1v5h1v1h3V8h3v3h-1v1h-7v-1h-1v-1h-1V2h1V1h1z
+      M26.75 3h3v1h1V3h3v2.5h-3v1h-1V12h-3z
+      M36 3h6.5v1h1v8H36v-1h-1V7h1V6h4.5V5H36z M38 8v2h2.5V8z
+      M46.5 12V5.5h-1.75V3.25h1.75V1h1V0h5.25v2.25H49.5v1h3.25V5.5H49.5V12z
+      M55.5 1h3v2.25H61V5.5h-2.5v4.25H61V12h-4.5v-1h-1V5.5H54V3.25h1.5z"/>
+  </defs>
+  <use href="#type" y="1" fill="#657287"/>
+  <use href="#type" y=".65" fill="#a5b2c7"/>
+  <use href="#type" fill="#fff"/>
+  <path fill="#b97b25" d="M11.25 1h3v2.5h-3z"/>
+  <path fill="#ffce4f" d="M11.25 0h3v2.5h-3z"/>
+</svg>

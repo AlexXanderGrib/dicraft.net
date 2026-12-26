@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "sveltekit",
+  "installCommand": "bun install --frozen-lockfile",
+  "buildCommand": "bun run build",
+  "redirects": [
+    { "source": "/ru", "destination": "/", "permanent": true },
+    { "source": "/en", "destination": "/", "permanent": true }
+  ]
+}
