@@ -5,6 +5,8 @@
   "buildCommand": "bun run build",
   "redirects": [
     { "source": "/ru", "destination": "/", "permanent": true },
-    { "source": "/en", "destination": "/", "permanent": true }
+    { "source": "/ru/", "destination": "/", "permanent": true },
+    { "source": "/en", "destination": "/", "permanent": true },
+    { "source": "/en/", "destination": "/", "permanent": true }
   ]
 }
