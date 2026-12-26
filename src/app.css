@@ -1,8 +1,8 @@
-@import "@fontsource-variable/onest";
+@import "@fontsource-variable/rubik";
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Onest Variable", Arial, sans-serif;
+  --font-sans: "Rubik Variable", Arial, sans-serif;
   --color-gold: #ffcf4d;
 }
 
@@ -62,13 +62,10 @@ a {
 }
 
 .brand {
-  gap: 13px;
-  font-size: 28px;
-  letter-spacing: -0.055em;
-  font-weight: 850;
+  gap: 11px;
 }
-.brand img {
-  width: 43px;
+.brand-icon {
+  width: 50px;
 }
 nav {
   gap: clamp(26px, 3vw, 68px);
@@ -106,7 +103,7 @@ nav {
   font-weight: 750;
 }
 .intro h1 {
-  width: clamp(420px, 39vw, 760px);
+  width: clamp(420px, 38vw, 760px);
   margin: clamp(20px, 2.6svh, 34px) 0 clamp(24px, 3.4svh, 48px);
   filter: drop-shadow(0 5px 8px #0003);
 }
@@ -352,11 +349,13 @@ nav {
     );
   }
   .brand {
-    font-size: 23px;
     gap: 9px;
   }
-  .brand img {
-    width: 36px;
+  .brand-icon {
+    width: 42px;
+  }
+  .brand-name {
+    width: 85px;
   }
   nav {
     gap: 24px;
@@ -392,7 +391,7 @@ nav {
 }
 
 @media (max-width: 640px) {
-  .brand span {
+  .brand-name {
     display: none;
   }
   nav {
@@ -508,8 +507,8 @@ nav {
     --top: 4svh;
     --bottom: 5svh;
   }
-  .brand img {
-    width: 35px;
+  .brand-icon {
+    width: 40px;
   }
   .intro {
     padding: 4svh 0;

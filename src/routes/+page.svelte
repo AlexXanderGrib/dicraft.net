@@ -15,8 +15,8 @@
   import { photos } from "../lib/photos";
   import "../app.css";
 
-  const description =
-    "DiCraft — сервер Minecraft. С 2021 года мы строим город с тихими дворами, небоскрёбами и собственной сетью метро.";
+  const intro = "Здесь мы строим город с тихими дворами, небоскрёбами и собственной сетью метро.";
+  const description = `DiCraft — сервер Minecraft. ${intro}`;
   const number = (n: number) => String(n).padStart(2, "0");
   const sourceSet = (id: string) => `/photos/${id}-1080.webp 1080w, /photos/${id}.webp 1920w`;
   let index = $state(0);
@@ -116,8 +116,8 @@
   {:else}
     <header class="flex items-center justify-between">
       <div class="brand flex items-center">
-        <img src="/block.svg" width="44" height="48" alt="" />
-        <span>DiCraft</span>
+        <img class="brand-icon" src="/mascot.svg" width="50" height="50" alt="" />
+        <img class="brand-name" src="/dicraft.svg" alt="DiCraft" width="100" height="21" />
       </div>
       <nav class="flex items-center" aria-label="Карты сервера">
         <a
@@ -155,12 +155,9 @@
         Minecraft-сервер
       </p>
       <h1>
-        <img src="/dicraft.svg" alt="DiCraft" width="610" height="130" />
+        <img src="/dicraft.svg" alt="DiCraft" width="610" height="126" />
       </h1>
-      <p class="blurb text-balance">
-        С 2021 года мы строим город с&nbsp;тихими дворами, небоскрёбами и&nbsp;собственной сетью
-        метро.
-      </p>
+      <p class="blurb text-balance">{intro}</p>
       <button
         type="button"
         class="open flex items-center justify-center gap-3"

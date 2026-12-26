@@ -5,7 +5,7 @@
     "": {
       "name": "dicraft.net",
       "devDependencies": {
-        "@fontsource-variable/onest": "^6.0.0",
+        "@fontsource-variable/rubik": "^6.0.0",
         "@lucide/svelte": "^1.96.0",
         "@sveltejs/adapter-static": "^4.0.2",
         "@sveltejs/kit": "^3.7.0",
@@ -23,7 +23,7 @@
     },
   },
   "packages": {
-    "@fontsource-variable/onest": ["@fontsource-variable/onest@6.0.0", "", {}, "sha512-C6z7s2ppDb5LswVFjhdGD5tfd39xLfPnLLTKo9fG6ZaLdGjPt7CZde/bfDOFJnHNScr9klWuMW0GwN9bodgw6Q=="],
+    "@fontsource-variable/rubik": ["@fontsource-variable/rubik@6.0.0", "", {}, "sha512-qw1Pky8ivv3Gj7Uf3XXAyboB9T10JE6oG7SmRKGv9ry1TJsEjzOqAf/ZX0t+rCp85Gqav1WvhhPtHtLXGSxwNA=="],
 
     "@jridgewell/gen-mapping": ["@jridgewell/gen-mapping@0.3.13", "", { "dependencies": { "@jridgewell/sourcemap-codec": "^1.5.0", "@jridgewell/trace-mapping": "^0.3.24" } }, "sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA=="],
 
