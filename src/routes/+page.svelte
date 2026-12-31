@@ -25,7 +25,19 @@
   let viewing = $state(false);
   let photoButton = $state<HTMLButtonElement>();
   let closeButton = $state<HTMLButtonElement>();
+  let filmstrip: HTMLDivElement;
   let touch: Touch | undefined;
+
+  $effect(() => {
+    const thumb = filmstrip.children[index] as HTMLButtonElement;
+    const left = thumb.offsetLeft - filmstrip.scrollLeft;
+    if (left < 6 || left + thumb.offsetWidth > filmstrip.clientWidth - 6) {
+      filmstrip.scrollTo({
+        left: thumb.offsetLeft - (filmstrip.clientWidth - thumb.offsetWidth) / 2,
+        behavior: prefersReducedMotion.current ? "instant" : "smooth",
+      });
+    }
+  });
 
   async function select(next: number) {
     selected = (next + photos.length) % photos.length;
@@ -80,7 +92,10 @@
 
 <svelte:window
   onkeydown={keydown}
-  ontouchstart={(e) => (touch = e.touches.length === 1 ? e.touches[0] : undefined)}
+  ontouchstart={(e) => {
+    touch =
+      e.touches.length === 1 && !filmstrip.contains(e.target as Node) ? e.touches[0] : undefined;
+  }}
   ontouchend={swipe}
 />
 
@@ -201,7 +216,7 @@
         <span class="name">{current.name}</span>
       </div>
     </div>
-    <div class="filmstrip flex" role="group" aria-label="Выбрать фотографию">
+    <div bind:this={filmstrip} class="filmstrip flex" role="group" aria-label="Выбрать фотографию">
       {#each photos as photo, i}
         <button
           class="thumb relative"
