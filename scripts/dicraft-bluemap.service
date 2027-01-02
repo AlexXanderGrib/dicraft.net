@@ -1,0 +1,10 @@
+[Unit]
+Description=Publish the Kurapatkas Overview BlueMap to Yandex Object Storage
+
+[Service]
+Type=oneshot
+Environment=AWS_PROFILE=dicraft-bluemap
+Environment=AWS_SHARED_CREDENTIALS_FILE=%h/.config/dicraft-bluemap/credentials
+ExecStartPre=/usr/bin/curl --fail --silent --show-error --max-time 3 --retry 30 --retry-all-errors --retry-delay 5 --retry-max-time 150 --output /dev/null http://127.0.0.1:8123/maps/kurapatkas/settings.json
+ExecStart=%h/.local/bin/dicraft-publish-bluemap
+TimeoutStartSec=25min

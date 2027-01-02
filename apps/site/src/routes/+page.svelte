@@ -1,14 +1,5 @@
 <script lang="ts">
-  import {
-    ArrowLeft,
-    ArrowRight,
-    ArrowUpRight,
-    Images,
-    LockKeyhole,
-    Map,
-    TrainFront,
-    X,
-  } from "@lucide/svelte";
+  import { ArrowLeft, ArrowRight, Images, Map, TrainFront, X } from "@lucide/svelte";
   import { tick } from "svelte";
   import { prefersReducedMotion } from "svelte/motion";
   import { fade } from "svelte/transition";
@@ -135,30 +126,13 @@
         <img class="brand-name" src="/dicraft.svg" alt="DiCraft" width="100" height="21" />
       </div>
       <nav class="flex items-center" aria-label="Карты сервера">
-        <a
-          href="https://metro.dicraft.net/"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="map-link"
-        >
+        <a href="/metro/" class="map-link">
           <TrainFront class="nav-icon" size={21} />
           <span>Схема метро</span>
-          <ArrowUpRight class="external" size={16} />
         </a>
-        <a
-          href="https://map.dicraft.net/"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="map-link"
-        >
+        <a href="/map/" class="map-link">
           <Map class="nav-icon" size={21} />
-          <span class="relative">
-            Карта мира
-            <span class="hint absolute left-0 flex items-center gap-1 whitespace-nowrap">
-              <LockKeyhole size={11} /> Нужен вход
-            </span>
-          </span>
-          <ArrowUpRight class="external" size={16} />
+          <span>Карта мира</span>
         </a>
       </nav>
     </header>

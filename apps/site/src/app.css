@@ -81,17 +81,6 @@ nav {
   transition: color 0.2s;
   text-shadow: 0 1px 10px #07112078;
 }
-.external {
-  margin-left: -5px;
-  opacity: 0.77;
-  transition: transform 0.2s;
-}
-.hint {
-  top: calc(100% + 3px);
-  font-size: 12px;
-  font-weight: 450;
-  color: #e5e9f3;
-}
 .intro {
   padding-block: 52px 60px;
 }
@@ -216,9 +205,6 @@ nav {
 @media (hover: hover) {
   .map-link:hover {
     color: var(--color-gold);
-  }
-  .map-link:hover .external {
-    transform: translate(2px, -2px);
   }
   .open:hover {
     transform: translateY(-3px);
@@ -375,9 +361,6 @@ nav {
     font-size: 15px;
     gap: 7px;
   }
-  .external {
-    margin-left: -4px;
-  }
   .intro {
     justify-content: flex-end;
     padding: 23svh 0 6svh;
@@ -414,13 +397,6 @@ nav {
   }
   .nav-icon {
     width: 18px;
-  }
-  .hint {
-    font-size: 11px;
-  }
-  .external {
-    width: 14px;
-    margin-left: -3px;
   }
   .intro {
     padding-top: 22svh;

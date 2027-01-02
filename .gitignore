@@ -1,6 +1,9 @@
 node_modules/
 .svelte-kit/
 build/
+dist/
+/apps/site/.static-build/
+/apps/site/static/bluemap/
 .vercel/
 out/
 .env

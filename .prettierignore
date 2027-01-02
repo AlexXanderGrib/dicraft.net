@@ -1,3 +1,8 @@
 .svelte-kit
 build
+dist
 .vercel
+apps/metro/src
+apps/metro/index.html
+apps/site/.static-build
+apps/site/static/bluemap
